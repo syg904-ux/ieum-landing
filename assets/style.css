@@ -252,12 +252,11 @@ h1 {
   letter-spacing: -0.05em;
 }
 h1 .mark {
-  background:
-    linear-gradient(rgba(14, 165, 233, .36), rgba(14, 165, 233, .36))
-    no-repeat left 100% / 100% 6px;
-  padding-bottom: 7px;
-  -webkit-box-decoration-break: clone;
-  box-decoration-break: clone;
+  text-decoration: underline;
+  text-decoration-color: rgba(14, 165, 233, .42);
+  text-decoration-thickness: .085em;
+  text-underline-offset: .12em;
+  text-decoration-skip-ink: none;
 }
 
 .lede {
@@ -637,9 +636,9 @@ h1 .mark {
   flex: none;
 }
 .float-card .dot svg { width: 15px; height: 15px; }
-.float-a { top: 74px; left: -26px; }
+.float-a { top: 34px; left: -54px; }
 .float-a .dot { background: var(--mint-soft); color: var(--mint); }
-.float-b { right: -22px; bottom: 74px; }
+.float-b { right: -36px; bottom: 104px; }
 .float-b .dot { background: var(--plum-soft); color: var(--plum); }
 
 /* ============================================================ 섹션 공통 */
