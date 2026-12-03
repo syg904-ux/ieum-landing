@@ -252,8 +252,12 @@ h1 {
   letter-spacing: -0.05em;
 }
 h1 .mark {
-  background: linear-gradient(transparent 64%, rgba(14, 165, 233, .22) 64%, rgba(14, 165, 233, .22) 92%, transparent 92%);
-  padding-bottom: 2px;
+  background:
+    linear-gradient(rgba(14, 165, 233, .36), rgba(14, 165, 233, .36))
+    no-repeat left 100% / 100% 6px;
+  padding-bottom: 7px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 .lede {
@@ -476,10 +480,10 @@ h1 .mark {
   overflow: hidden;
 }
 .item-shot svg.drill {
-  width: 138px;
-  height: 138px;
+  width: 152px;
+  height: 152px;
   color: var(--sky-deep);
-  opacity: .92;
+  opacity: .95;
 }
 .item-shot .grid-lines {
   position: absolute;
@@ -1070,12 +1074,11 @@ h2 {
 .faq .plus::after { width: 1.5px; height: 9px; }
 .faq details[open] summary { color: var(--ink); }
 .faq details[open] .plus {
-  transform: rotate(45deg);
-  background: var(--navy);
-  border-color: var(--navy);
+  background: var(--sky-soft);
+  border-color: rgba(14, 165, 233, .28);
 }
-.faq details[open] .plus::before,
-.faq details[open] .plus::after { background: #fff; }
+.faq details[open] .plus::before { background: var(--sky-deep); }
+.faq details[open] .plus::after { height: 0; opacity: 0; }
 .faq .ans {
   padding: 0 46px 20px 2px;
   color: var(--slate);
