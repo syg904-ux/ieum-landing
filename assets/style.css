@@ -948,7 +948,74 @@ h2 {
 }
 .step p b { color: var(--ink-soft); font-weight: 700; }
 
-/* ============================================================ 04 안전 장치 */
+/* ============================================================ 04 취소·환불 */
+
+.policy {
+  margin-top: 44px;
+  border-top: 1px solid var(--line-strong);
+}
+.policy-row {
+  display: grid;
+  grid-template-columns: 196px minmax(0, 1fr);
+  gap: 26px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+.policy-when {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 1px;
+  color: var(--ink);
+  font-size: .85rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.policy-when i {
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--mint);
+  flex: none;
+}
+.policy-when small {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: 0;
+}
+.policy-row.no .policy-when i { background: var(--coral); }
+.policy-row.deposit .policy-when i { background: var(--sky); }
+.policy-what b {
+  display: block;
+  color: var(--ink);
+  font-size: .96rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.policy-row.no .policy-what b { color: var(--coral); }
+.policy-what p {
+  margin: 7px 0 0;
+  max-width: 54em;
+  color: var(--slate);
+  font-size: .885rem;
+  line-height: 1.78;
+}
+.policy-what p b { display: inline; color: var(--ink-soft); font-weight: 700; }
+.policy-foot {
+  display: flex;
+  gap: 9px;
+  margin-top: 22px;
+  color: var(--muted);
+  font-size: .82rem;
+  line-height: 1.7;
+}
+.policy-foot svg { width: 16px; height: 16px; flex: none; margin-top: 2px; color: var(--muted); }
+
+/* ============================================================ 05 안전 장치 */
 
 .safe-grid {
   display: grid;
@@ -1254,6 +1321,20 @@ h2 {
 }
 .cta-card .mail:hover { background: rgba(255, 255, 255, .1); border-color: rgba(255, 255, 255, .3); color: #fff; }
 .cta-card .mail svg { width: 15px; height: 15px; }
+.cta-card .phone {
+  margin: 11px 0 0;
+  color: #87a0b2;
+  font-size: .78rem;
+  text-align: center;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.cta-card .phone a {
+  color: #dceaf4;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255, 255, 255, .22);
+}
+.cta-card .phone a:hover { color: #fff; }
 
 /* ============================================================ 바닥글 */
 
@@ -1384,6 +1465,8 @@ h2 {
   .step { grid-template-columns: 44px minmax(0, 1fr); gap: 6px 16px; }
   .step p { grid-column: 2; }
   .head-in { height: 64px; }
+  .policy-row { grid-template-columns: 1fr; gap: 8px; }
+  .policy-when small { display: inline; margin-left: 6px; }
 }
 
 @media (max-width: 620px) {
